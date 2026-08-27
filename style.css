@@ -1,0 +1,19 @@
+body{
+    background-color: black;
+    color: cyan;
+}
+
+.amarelo{
+    color: yellow;
+}
+
+#rosa{
+    color: pink;
+}
+
+a{
+    color: red;
+}
+a:hover{
+    color: hotpink;
+}
